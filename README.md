@@ -1,18 +1,16 @@
-# Agent Skill Trinity — 56 skills, 3 bundles
+# aegis-agent-kernel — 17 modul
 
-Semua skill custom yang kami pakai sehari-hari, digabung per jalur yang sejalan
-jadi **tiga skill besar** untuk AI agent. Bukan 56 file terpisah lagi: satu
-bundle, satu core contract, modul-modulnya berurutan sesuai routing kerja.
+Skill custom yang kami pakai sehari-hari, digabung jadi **satu skill besar**
+untuk AI agent. Bukan 17 file terpisah lagi: satu bundle, satu core contract,
+modul-modulnya berurutan sesuai routing kerja.
 
 | Bundle | Modul | Isi |
 |---|---:|---|
 | [`aegis-agent-kernel`](skills/aegis-agent-kernel/SKILL.md) | 17 | Bug bounty & security research: eligibility/cost gate, hunt playbook, web lane, coverage ledger, differential review, challenge-report sebelum submit, report writer, lane riset + ledger sumber, verifikasi airdrop/testnet, agent belajar mandiri, terima job otomatis yang aman, skill creator, engineering workflow |
-| [`musicforge-ai-pipeline`](skills/musicforge-ai-pipeline/SKILL.md) | 33 | Pipeline musik AI ujung-ke-ujung: songwriting, lirik/hook/chorus/rhyme/prosody, melodi, chord, struktur, aransemen, genre & instrumen, BPM, prompt engineering, mixing, cover art, branding, metadata, release checklist, distribution preflight, jingle, podcast intro, game soundtrack, music video |
-| [`creator-motion-engine`](skills/creator-motion-engine/SKILL.md) | 6 | Produksi kreator short-form: video karakter 3D luwes, film sejarah, sulap motion, animasi what-if, UI/UX entry, visual QC Shorts |
 
-Total: **56 modul → 3 skill.**
+Total: **17 modul → 1 skill.**
 
-## Aturan inti (semua bundle)
+## Aturan inti
 
 - Bukti dulu, klaim belakangan. Label wajib: HIPOTESIS / NEEDS-EVIDENCE /
   BLOCKED / TERBUKTI. Tanpa bukti live, skor maksimum 20%.
@@ -27,9 +25,9 @@ Total: **56 modul → 3 skill.**
 
 ## Cara pakai
 
-Salin folder bundle yang dibutuhkan ke direktori skill agent kamu, atau pakai
-`SKILL.md`-nya sebagai instruksi sistem/prompt. Baca core contract di atas
-dulu — itu yang menang bila modul bertabrakan — lalu modul sesuai routing.
+Salin folder `skills/aegis-agent-kernel` ke direktori skill agent kamu, atau
+pakai `SKILL.md`-nya sebagai instruksi sistem/prompt. Baca core contract di
+atas dulu — itu yang menang bila modul bertabrakan — lalu modul sesuai routing.
 
 ## Lisensi & atribusi
 
