@@ -6,7 +6,7 @@ bundle, satu core contract, modul-modulnya berurutan sesuai routing kerja.
 
 | Bundle | Modul | Isi |
 |---|---:|---|
-| [`agentsec-bounty-kernel`](skills/agentsec-bounty-kernel/SKILL.md) | 17 | Bug bounty & security research: eligibility/cost gate, hunt playbook, web lane, coverage ledger, differential review, challenge-report sebelum submit, report writer, lane riset + ledger sumber, verifikasi airdrop/testnet, agent belajar mandiri, terima job otomatis yang aman, skill creator, engineering workflow |
+| [`aegis-agent-kernel`](skills/aegis-agent-kernel/SKILL.md) | 17 | Bug bounty & security research: eligibility/cost gate, hunt playbook, web lane, coverage ledger, differential review, challenge-report sebelum submit, report writer, lane riset + ledger sumber, verifikasi airdrop/testnet, agent belajar mandiri, terima job otomatis yang aman, skill creator, engineering workflow |
 | [`musicforge-ai-pipeline`](skills/musicforge-ai-pipeline/SKILL.md) | 33 | Pipeline musik AI ujung-ke-ujung: songwriting, lirik/hook/chorus/rhyme/prosody, melodi, chord, struktur, aransemen, genre & instrumen, BPM, prompt engineering, mixing, cover art, branding, metadata, release checklist, distribution preflight, jingle, podcast intro, game soundtrack, music video |
 | [`creator-motion-engine`](skills/creator-motion-engine/SKILL.md) | 6 | Produksi kreator short-form: video karakter 3D luwes, film sejarah, sulap motion, animasi what-if, UI/UX entry, visual QC Shorts |
 
