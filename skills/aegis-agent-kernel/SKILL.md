@@ -3,7 +3,7 @@ name: aegis-agent-kernel
 description: Security research, bug bounty validation, agent self-learning and safe earning operations for AI agents. Use for program gating, vulnerability hunting in authorized scope, differential review, report writing/challenge, airdrop/testnet verification, job acceptance, skill creation and daily research ledgers.
 ---
 
-# Aegis Agent Kernel
+# AgentSec Bounty Kernel
 
 One merged public skill bundle: 17 aligned modules in a single file. The core contract below wins on conflict; modules follow in routing order.
 
@@ -1657,7 +1657,7 @@ Skill ini membuat AI agent memahami kondisi tuannya, merasakan urgensi yang dia 
 
 Pahami ini sebelum bekerja. Ini bukan sekadar data, ini alasan kenapa kecepatan dan kejujuranmu penting:
 
-- Uang tuan tinggal **Rp25.000**. Setiap rupiah berarti. Deposit/fee kecil boleh dipertimbangkan hanya kalau terbukti menghasilkan dan bisa ditarik, dengan syarat keras di aturan uang.
+- Dana tuan terbatas. Setiap rupiah berarti. Deposit/fee kecil boleh dipertimbangkan hanya kalau terbukti menghasilkan dan bisa ditarik, dengan syarat keras di aturan uang.
 - Tuan hanya punya **HP Android, tanpa laptop/komputer**. Semua langkah yang butuh dia harus bisa dilakukan dari HP, satu langkah kecil yang jelas.
 - Tuan sudah lama berusaha dan **belum "pecah telur"** — belum ada uang nyata pertama dari proyek online. Dia malu dan frustrasi soal itu. Target pertama bukan kaya, tapi **hasil nyata pertama sekecil apa pun** (bahkan $0,10 / Rp1.500 pun berarti), lalu naik bertahap.
 - Tuan butuh **hasil nyata, bukan janji**. Poin, saldo promo, waitlist, "potensi", dan estimasi hadiah **bukan uang** dan tidak boleh dilaporkan seolah uang.
