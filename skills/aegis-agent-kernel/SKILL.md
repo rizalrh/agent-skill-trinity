@@ -1,9 +1,9 @@
 ---
-name: agentsec-bounty-kernel
+name: aegis-agent-kernel
 description: Security research, bug bounty validation, agent self-learning and safe earning operations for AI agents. Use for program gating, vulnerability hunting in authorized scope, differential review, report writing/challenge, airdrop/testnet verification, job acceptance, skill creation and daily research ledgers.
 ---
 
-# AgentSec Bounty Kernel
+# Aegis Agent Kernel
 
 One merged public skill bundle: 17 aligned modules in a single file. The core contract below wins on conflict; modules follow in routing order.
 
